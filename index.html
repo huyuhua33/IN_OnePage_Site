@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IN - ME=WE Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;1,300;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav__inner">
+        <a class="logo-wrap" href="#top" aria-label="IN home">
+          <span class="logo" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <span class="logo-wordmark">IN</span>
+        </a>
+        <nav class="nav__menu" aria-label="Main navigation">
+          <a href="#mewe" data-i18n="nav.mewe">ME=WE</a>
+          <a href="#workshops" data-i18n="nav.workshops">Workshops</a>
+          <a href="#practice" data-i18n="nav.practice">Practice</a>
+          <a href="#connect" data-i18n="nav.connect">Connect</a>
+        </nav>
+        <div class="nav__right lang" role="group" aria-label="Language selector">
+          <button class="active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <span class="dot"></span>
+          <button type="button" data-lang="ko" aria-pressed="false">KR</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="hero__eyebrow" data-i18n="hero.eyebrow">A studio for practicing connection</p>
+          <h1 data-i18n="hero.title">Start within.<br><em>Share</em> the space.<br>Serve the whole.</h1>
+          <p class="hero__lede" data-i18n="hero.lede">
+            IN reimagines the relationship between ME and WE, then practices it
+            together through dialogue, reflection, making, and collective action.
+          </p>
+          <div class="hero__actions">
+            <a class="pill pill--dark" href="#workshops" data-i18n="hero.primary">Explore workshops</a>
+            <a class="pill" href="#connect" data-i18n="hero.secondary">Are you IN?</a>
+          </div>
+        </div>
+        <div class="hero__symbol" aria-label="ME and WE overlapping into one shared field">
+          <svg viewBox="0 0 620 540" role="img">
+            <circle class="circle circle--me" cx="220" cy="270" r="190"></circle>
+            <circle class="circle circle--we" cx="400" cy="270" r="190"></circle>
+            <text x="138" y="282">me</text>
+            <text x="484" y="282" class="text-light">we</text>
+            <g class="equals" transform="translate(310,270)">
+              <rect x="-25" y="-12" width="50" height="4" rx="2"></rect>
+              <rect x="-25" y="8" width="50" height="4" rx="2"></rect>
+            </g>
+          </svg>
+          <span data-i18n="hero.symbol">One shared field</span>
+        </div>
+      </section>
+
+      <section class="essay" id="mewe">
+        <span class="marker" data-i18n="essay.marker">01 - Recognizing the relational pattern</span>
+        <h2 data-i18n="essay.title">ME=WE names a reality already at work.</h2>
+        <p data-i18n="essay.p1">
+          It is natural to feel separate at times: in teams when collaboration
+          feels strained, in families when misunderstanding lingers, in
+          communities when alignment feels fragile, and even within ourselves.
+        </p>
+        <p data-i18n="essay.p2">
+          And yet, something else is quietly true. We are constantly influencing
+          one another. A tone changes the atmosphere. A gesture softens tension.
+          A single decision reshapes a conversation.
+        </p>
+        <p class="essay__callout" data-i18n="essay.callout">
+          Relationships are not something we create. They are something we are
+          already inside.
+        </p>
+      </section>
+
+      <section class="resonance" aria-labelledby="resonance-title">
+        <div class="section-head">
+          <span class="marker" data-i18n="resonance.marker">02 - Life reflects the pattern</span>
+          <h2 id="resonance-title" data-i18n="resonance.title">Separation may be felt. <em>Relationships are structural.</em></h2>
+        </div>
+        <div class="res-grid">
+          <article class="res-card">
+            <div class="res-visual">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <path d="M34 18Q98 44 34 70Q98 96 34 122" class="stroke-yellow"></path>
+                <path d="M106 18Q42 44 106 70Q42 96 106 122" class="stroke-pink"></path>
+              </svg>
+            </div>
+            <span>i.</span>
+            <p data-i18n="resonance.dna">DNA strands appear separate, yet neither sustains life alone.</p>
+          </article>
+          <article class="res-card">
+            <div class="res-visual">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <path d="M14 76Q38 32 70 76T126 76" class="stroke-purple thin"></path>
+                <path d="M14 64Q38 108 70 64T126 64" class="stroke-teal thin"></path>
+                <circle cx="70" cy="70" r="10" class="fill-yellow"></circle>
+              </svg>
+            </div>
+            <span>ii.</span>
+            <p data-i18n="resonance.nervous">Our nervous systems regulate through interaction.</p>
+          </article>
+          <article class="res-card">
+            <div class="res-visual">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <circle cx="52" cy="54" r="38" class="fill-green"></circle>
+                <circle cx="88" cy="54" r="38" class="fill-teal"></circle>
+                <circle cx="70" cy="90" r="38" class="fill-yellow"></circle>
+              </svg>
+            </div>
+            <span>iii.</span>
+            <p data-i18n="resonance.ecosystem">Ecosystems thrive through interdependence.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience" id="practice">
+        <div class="experience__head">
+          <div>
+            <span class="marker" data-i18n="practice.marker">03 - The experience</span>
+            <h2 data-i18n="practice.title">ME=WE unfolds through practice, not as theory.</h2>
+          </div>
+          <p data-i18n="practice.lede">
+            The practice moves from my frame, to noticing the ripple, to facing
+            the challenge together, to acting with the whole field in mind.
+          </p>
+        </div>
+        <div class="stages">
+          <article class="stage">
+            <span>i.</span>
+            <div class="stage__diagram circles-apart"></div>
+            <h3>ME != WE</h3>
+            <p data-i18n="stage.one">I remain inside my own frame.</p>
+          </article>
+          <article class="stage">
+            <span>ii.</span>
+            <div class="stage__diagram circles-touch"></div>
+            <h3>ME WE</h3>
+            <p data-i18n="stage.two">I begin to notice that my choices ripple outward.</p>
+          </article>
+          <article class="stage">
+            <span>iii.</span>
+            <div class="stage__diagram circles-overlap"></div>
+            <h3>(ME WE)</h3>
+            <p data-i18n="stage.three">We connect and face the challenge as one unit.</p>
+          </article>
+          <article class="stage">
+            <span>iv.</span>
+            <div class="stage__diagram circles-union"></div>
+            <h3>ME = WE</h3>
+            <p data-i18n="stage.four">When I move, the relational field moves.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="workshops" id="workshops">
+        <div class="section-head section-head--wide">
+          <span class="marker" data-i18n="workshops.marker">04 - Choose an entry point</span>
+          <h2 data-i18n="workshops.title">Workshops for all, youth, organizations, and facilitators.</h2>
+        </div>
+        <div class="workshop-grid">
+          <article class="workshop-card yellow">
+            <div class="card-bar" data-i18n="card.core.label">Core</div>
+            <h3 data-i18n="card.core.title">ME=WE Core Workshop</h3>
+            <p data-i18n="card.core.body">
+              A three-hour hands-on journey to rediscover relationships from a
+              new angle through simple making, shared questions, and co-design.
+            </p>
+            <a href="#connect" data-i18n="card.core.cta">Invite this workshop</a>
+          </article>
+          <article class="workshop-card pink">
+            <div class="card-bar" data-i18n="card.mobius.label">Mobius</div>
+            <h3 data-i18n="card.mobius.title">ME=WE Mobius Making</h3>
+            <p data-i18n="card.mobius.body">
+              A 120-minute participatory workshop that uses the Mobius strip to
+              explore how self and others form one continuous surface.
+            </p>
+            <a href="#connect" data-i18n="card.mobius.cta">Sign up</a>
+          </article>
+          <article class="workshop-card teal">
+            <div class="card-bar" data-i18n="card.youth.label">Youth</div>
+            <h3 data-i18n="card.youth.title">Second Life</h3>
+            <p data-i18n="card.youth.body">
+              A four-session youth series for inner strength, healthy habits,
+              purpose, happiness, and leading a personal shift.
+            </p>
+            <a href="#connect" data-i18n="card.youth.cta">Start Level #1</a>
+          </article>
+          <article class="workshop-card purple">
+            <div class="card-bar" data-i18n="card.teams.label">Teams</div>
+            <h3 data-i18n="card.teams.title">Metanoia Within</h3>
+            <p data-i18n="card.teams.body">
+              A format for organizations to foster awareness, relational
+              alignment, meaningful work, and responsible collective action.
+            </p>
+            <a href="#connect" data-i18n="card.teams.cta">Plan a session</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote">
+        <blockquote data-i18n="quote.body">
+          "Our society must move from the ego-system to ecosystem awareness
+          that considers others and includes the whole."
+        </blockquote>
+        <cite>- Otto Scharmer</cite>
+      </section>
+
+      <section class="connect" id="connect">
+        <span class="marker" data-i18n="connect.marker">05 - Connect</span>
+        <h2 data-i18n="connect.title">Join a studio, become a facilitator, or start a conversation.</h2>
+        <div class="connect__links">
+          <a href="https://www.innoco.co">www.innoco.co</a>
+          <a href="https://www.instagram.com/innoco.co">instagram innoco.co</a>
+          <a href="mailto:yunsun@innoco.co">yunsun@innoco.co</a>
+          <a href="tel:+821072629876">+82 10 7262 9876</a>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
